@@ -1,0 +1,16 @@
+{
+  "name": "South Gate — fictional practice village",
+  "source": "sample",
+  "objects": [
+    {"id":"th","label":"Town Hall","x":0.5,"y":0.42,"confidence":1,"status":"sample"},
+    {"id":"in1","label":"Inferno Tower","x":0.37,"y":0.38,"confidence":1,"status":"sample"},
+    {"id":"in2","label":"Inferno Tower","x":0.63,"y":0.38,"confidence":1,"status":"sample"},
+    {"id":"sc1","label":"Scattershot","x":0.26,"y":0.48,"confidence":1,"status":"sample"},
+    {"id":"sc2","label":"Scattershot","x":0.74,"y":0.48,"confidence":1,"status":"sample"},
+    {"id":"ad1","label":"Air Defense","x":0.34,"y":0.23,"confidence":1,"status":"sample"},
+    {"id":"ad2","label":"Air Defense","x":0.66,"y":0.23,"confidence":1,"status":"sample"},
+    {"id":"cc","label":"Clan Castle","x":0.5,"y":0.56,"confidence":1,"status":"sample"},
+    {"id":"ea","label":"Eagle Artillery","x":0.5,"y":0.22,"confidence":1,"status":"sample"}
+  ],
+  "army": {"capacity":240,"spellCapacity":10,"confirmed":true,"units":[{"name":"Dragon","count":10,"housing":20,"unlocked":true},{"name":"Balloon","count":8,"housing":5,"unlocked":true}],"spells":[{"name":"Rage","count":3,"housing":2,"unlocked":true},{"name":"Freeze","count":4,"housing":1,"unlocked":true}]}
+}
